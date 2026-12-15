@@ -38,7 +38,7 @@ return {
 	gray_light = "#6E7781",
 	gray_olive = "#E1D1B3", -- fallback
 	gray_teal = "#B7D9E1", -- fallback
-	green = "#116329",
+	green = "#B3F6C0",
 	green_bg = "#E5EDE6",
 	green_border = "#116329",
 	green_dark = "#8CBF9B", -- fallback
